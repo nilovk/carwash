@@ -1,0 +1,154 @@
+{
+  "document": {
+    "lang": "en-IE",
+    "title": "Grove Car Wash & Valet | Athlone",
+    "description": "Request a car wash or valet in Athlone. Choose your service and preferred time, then send your request to Grove Car Wash & Valet on WhatsApp.",
+    "themeColor": "#161719",
+    "ogTitle": "That fresh-car feeling. Made simple.",
+    "ogDescription": "Car wash and valeting in Athlone. Request your preferred service and time on WhatsApp.",
+    "ogImageAlt": "Grove Car Wash & Valet, car wash and valeting in Athlone"
+  },
+  "navigation": {
+    "skipLink": "Skip to content",
+    "homeLabel": "Grove Car Wash & Valet home",
+    "items": [
+      { "label": "Services", "href": "#services" },
+      { "label": "How it works", "href": "#how-it-works" },
+      { "label": "Find us", "href": "#find-us" }
+    ],
+    "cta": "Request a wash",
+    "callLabel": "Call Grove Car Wash & Valet"
+  },
+  "hero": {
+    "eyebrow": "CAR WASH & VALET · ATHLONE",
+    "desktopHeadingLines": ["That fresh-car", "feeling.", "Made simple."],
+    "mobileHeadingLines": ["That fresh-car", "feeling."],
+    "accentText": "fresh-car",
+    "body": "Choose your service and preferred time. We’ll confirm your visit on WhatsApp.",
+    "imageAlt": "Illustrative close-up of a black car covered in snow foam and water droplets",
+    "benefits": [
+      { "icon": "CarFront", "text": "Inside & out" },
+      { "icon": "UserRound", "text": "Personal service" }
+    ]
+  },
+  "form": {
+    "eyebrow": "YOUR NEXT CLEAN",
+    "heading": "Request your visit",
+    "intro": "Choose what works for you.",
+    "serviceLegend": "Choose a service",
+    "dateTimeLegend": "Preferred date & time",
+    "dateLabel": "Preferred date",
+    "datePlaceholder": "Choose a date",
+    "datePlaceholderCompact": "Date",
+    "dateAriaLabel": "Choose your preferred date",
+    "dateClear": "Clear date",
+    "calendarCaption": "Choose a preferred date",
+    "calendarPrevious": "Previous month",
+    "calendarNext": "Next month",
+    "calendarWeekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+    "timeLabel": "Preferred time",
+    "timePlaceholder": "Choose a time",
+    "timePlaceholderCompact": "Time",
+    "timeNoDate": "Choose a date first",
+    "timeEmpty": "No times to request on this date. Please choose another date.",
+    "timeHelp": "Times are preferences, not reserved slots. We’ll confirm availability on WhatsApp.",
+    "detailsLegend": "Your details",
+    "nameLabel": "Your name",
+    "namePlaceholder": "Your name",
+    "phoneLabel": "Phone number",
+    "phonePlaceholder": "Phone number",
+    "notesLabel": "Vehicle / notes (optional)",
+    "notesPlaceholder": "Vehicle / notes (optional)",
+    "notesHelp": "Up to 300 characters. Please don’t include sensitive information.",
+    "cta": "Continue in WhatsApp",
+    "handoffHelp": "Review and send your request in WhatsApp. Your visit is confirmed when we reply.",
+    "privacyLink": "How we use your details",
+    "copyCta": "Copy request",
+    "copied": "Request copied. Paste it into WhatsApp and send it to us.",
+    "copyFailure": "Couldn’t copy automatically. Select and copy the message below.",
+    "handoffHeading": "Finish in WhatsApp",
+    "handoffBody": "Your message is ready. Send it in WhatsApp, then wait for us to confirm your visit.",
+    "handoffRetry": "Open WhatsApp again",
+    "handoffCopyHelp": "WhatsApp didn’t open? Copy your request and contact us on 086 074 3323.",
+    "handoffEdit": "Edit request",
+    "manualCopyLabel": "Your request message",
+    "errorSummary": "Please check the highlighted fields.",
+    "errors": {
+      "service": "Choose a service.",
+      "date": "Choose a preferred date.",
+      "invalidDate": "Choose an available request date within the next 90 days.",
+      "closedDate": "We’re closed on Sundays and Mondays. Please choose another date.",
+      "time": "Choose a preferred time.",
+      "invalidTime": "Choose a time at least 60 minutes from now during our opening hours.",
+      "nameRequired": "Enter your name.",
+      "nameLength": "Use between 2 and 80 characters.",
+      "phoneRequired": "Enter your phone number.",
+      "phoneInvalid": "Enter a phone number with 7–15 digits. You can include +, spaces, brackets or hyphens.",
+      "notesLength": "Keep your notes to 300 characters or fewer.",
+      "controlCharacters": "Remove unsupported control characters."
+    }
+  },
+  "steps": {
+    "headingLines": ["A clean car.", "Three easy steps."],
+    "items": [
+      { "icon": "CarFront", "title": "Choose your service", "body": "Car Wash, Mini Valet or Full Valet." },
+      { "icon": "CalendarDays", "title": "Pick a preferred time", "body": "Select a date and time that suit you." },
+      { "icon": "MessageCircle", "title": "Send on WhatsApp", "body": "Send your request. We’ll confirm your visit." }
+    ]
+  },
+  "contact": {
+    "eyebrow": "COME SAY HELLO",
+    "heading": "Find us in Athlone.",
+    "body": "You’ll find Grove Car Wash & Valet at The Grove on Galway Road, Baylough.",
+    "directionsCta": "Get directions",
+    "phoneLabel": "Phone / WhatsApp",
+    "emailLabel": "Email",
+    "facebookLabel": "Facebook",
+    "facebookText": "Grove Car Wash and Valet",
+    "hoursHeading": "Opening hours",
+    "hoursNote": "Please contact us to check public holiday opening hours."
+  },
+  "footer": {
+    "privacyLink": "Privacy notice",
+    "installCta": "Install app",
+    "copyright": "© {year} Grove Car Wash & Valet.",
+    "photoCredit": "Car photograph is illustrative and does not show our premises.",
+    "location": "Athlone, Ireland"
+  },
+  "privacy": {
+    "title": "How we use your details",
+    "close": "Close privacy notice",
+    "paragraphs": [
+      "This form prepares a message on your device. Grove Car Wash & Valet receives your request only after you send it in WhatsApp.",
+      "Your message includes the service, preferred date and time, your name and phone number, and any notes you enter. We use these details to respond to your enquiry and arrange your visit.",
+      "The website does not save form entries in browser storage or a website database. A draft stays in this open page until you reload or close it. Opening WhatsApp shares the prepared message with WhatsApp; its own privacy terms apply.",
+      "For a question about your request or your personal details, contact grovecarvalet@gmail.com or +353 86 074 3323.",
+      "Your appointment is confirmed only when Grove Car Wash & Valet replies to confirm it."
+    ]
+  },
+  "pwa": {
+    "name": "Grove Car Wash & Valet",
+    "shortName": "Grove Wash",
+    "description": "Request a car wash or valet in Athlone.",
+    "offlineBanner": "You’re offline. You can fill in the form, but reconnect before continuing in WhatsApp.",
+    "offlineButton": "Reconnect to use WhatsApp",
+    "updateTitle": "A new version is available.",
+    "updateBody": "Reload to update. This clears your unsent form.",
+    "updateCta": "Reload",
+    "updateLater": "Later",
+    "installTitle": "Keep Grove close by",
+    "installBody": "Add Grove Wash to your home screen for a quick return.",
+    "installButton": "Install",
+    "iosInstructions": "In Safari, tap Share, then Add to Home Screen.",
+    "installClose": "Close install instructions"
+  },
+  "system": {
+    "notFoundHeading": "Let’s get you back on the road.",
+    "notFoundBody": "This page isn’t here. Return to Grove Car Wash & Valet.",
+    "notFoundCta": "Back to home",
+    "errorHeading": "Something didn’t load.",
+    "errorBody": "Please reload the page or call us on 086 074 3323.",
+    "reloadCta": "Reload page",
+    "noScript": "Turn on JavaScript to use the request form. You can also call Grove Car Wash & Valet on 086 074 3323 or email grovecarvalet@gmail.com."
+  }
+}

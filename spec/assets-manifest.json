@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "assets/brand/apple-touch-icon-180.png",
+      "bytes": 22772,
+      "sha256": "fd4be4a2a8409566522a2d9679dbaac85f047f0a65fbd192612564b479899930",
+      "production": true,
+      "width": 180,
+      "height": 180,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/brand/favicon-16.png",
+      "bytes": 578,
+      "sha256": "7ac4227703eea5f5da8de62dcc146ca7afb1328cc53d6c9be0d0f10317ea231d",
+      "production": true,
+      "width": 16,
+      "height": 16,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/brand/favicon-32.png",
+      "bytes": 1375,
+      "sha256": "7f8bb1ff33e30085ce932eee887b64c5dc19c2472629b25722ddc1385e53c74b",
+      "production": true,
+      "width": 32,
+      "height": 32,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/brand/favicon.ico",
+      "bytes": 8490,
+      "sha256": "2f52afc7735d01492f8b53db022272ad546938000368174a3b0331016b046471",
+      "production": true,
+      "width": 64,
+      "height": 64,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/brand/grove-app-icon-master.png",
+      "bytes": 1173323,
+      "sha256": "46fe374c4c6f641daa7225bf8be38c53b0f438eb5538af23d9ab6341a201bd6a",
+      "production": false,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/brand/grove-logo-400.png",
+      "bytes": 48492,
+      "sha256": "f3f4d740407c3d40eaadf5a8d29644f22db1688d6e66f3184bd9609a02e31a33",
+      "production": true,
+      "width": 400,
+      "height": 143,
+      "mode": "RGBA"
+    },
+    {
+      "path": "assets/brand/grove-logo-800.png",
+      "bytes": 157067,
+      "sha256": "ab476a35490e7c20006bf8c7a92160d3a87f5f54244dade45be72d0e9f984d2b",
+      "production": true,
+      "width": 800,
+      "height": 286,
+      "mode": "RGBA"
+    },
+    {
+      "path": "assets/brand/grove-logo-master.png",
+      "bytes": 888024,
+      "sha256": "87f02a3c82d4c760324cb22e689b78fa3226b16edc177d5930a374f6ca709d04",
+      "production": false,
+      "width": 2098,
+      "height": 749,
+      "mode": "RGBA"
+    },
+    {
+      "path": "assets/brand/icon-192.png",
+      "bytes": 26024,
+      "sha256": "a466ecd1d35017ff585b525f395c1c4ac3441fc01e932038c0943a72178c1aa3",
+      "production": true,
+      "width": 192,
+      "height": 192,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/brand/icon-512.png",
+      "bytes": 187186,
+      "sha256": "c2a632e15158aae599be7b73d31ddc77d9568904b9832e3b7944ad386f11f815",
+      "production": true,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/brand/icon-maskable-512.png",
+      "bytes": 126278,
+      "sha256": "55fccbef0e22de4624ec02177db3af6965356bf0da0cb29405a61ed006edf2eb",
+      "production": true,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/fonts/inter-latin-wght-normal.woff2",
+      "bytes": 48256,
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+      "production": true
+    },
+    {
+      "path": "assets/fonts/LICENSE",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "production": true
+    },
+    {
+      "path": "assets/photos/hero-1280.webp",
+      "bytes": 257610,
+      "sha256": "36df8071d0fb2ff81890da9359e82da3aa773a1f043e09b8f4f8b52a583b566a",
+      "production": true,
+      "width": 1280,
+      "height": 853,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/photos/hero-1536.webp",
+      "bytes": 335452,
+      "sha256": "5cc89ccd7375746a167e0da08673e3d46d64bae6f7166b4540f8cd26eeed28bd",
+      "production": true,
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/photos/hero-640.webp",
+      "bytes": 88702,
+      "sha256": "69d5749909d89916f25dd3629efe2b26211a267ec988f5bea2148f479a27a684",
+      "production": true,
+      "width": 640,
+      "height": 427,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/photos/hero-master.png",
+      "bytes": 3136707,
+      "sha256": "ef340aa52c66af9e15060a7c7f010108fd6785bef6534bf2b33187934104225f",
+      "production": false,
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "assets/social/grove-og-1200x630.png",
+      "bytes": 839783,
+      "sha256": "08e2e5494325519ed91fde9aeeab5a81b84ec1ef1149ed1a4f2d2f8ad1c6396f",
+      "production": true,
+      "width": 1200,
+      "height": 630,
+      "mode": "RGB"
+    }
+  ]
+}

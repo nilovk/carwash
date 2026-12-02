@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "approvedOn": "2026-12-02",
+  "name": "Grove Car Wash & Valet",
+  "locale": "en-IE",
+  "timeZone": "Europe/Dublin",
+  "address": {
+    "line1": "The Grove, Galway Rd",
+    "line2": "Baylough, Athlone",
+    "region": "Co. Westmeath",
+    "country": "Ireland",
+    "singleLine": "The Grove, Galway Rd, Baylough, Athlone, Co. Westmeath, Ireland"
+  },
+  "contact": {
+    "phoneDisplay": "086 074 3323",
+    "phoneInternationalDisplay": "+353 86 074 3323",
+    "phoneE164": "+353860743323",
+    "whatsAppDigits": "353860743323",
+    "phoneHref": "tel:+353860743323",
+    "email": "grovecarvalet@gmail.com",
+    "emailHref": "mailto:grovecarvalet@gmail.com",
+    "facebookUrl": "https://www.facebook.com/grovecarwash/",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Grove%20Car%20Wash%20%26%20Valet%2C%20The%20Grove%2C%20Galway%20Rd%2C%20Baylough%2C%20Athlone%2C%20Co.%20Westmeath%2C%20Ireland"
+  },
+  "openingHours": {
+    "0": null,
+    "1": null,
+    "2": { "open": "09:00", "close": "17:30" },
+    "3": { "open": "09:00", "close": "17:30" },
+    "4": { "open": "09:00", "close": "17:30" },
+    "5": { "open": "09:00", "close": "18:30" },
+    "6": { "open": "09:00", "close": "17:00" }
+  },
+  "openingHoursDisplay": [
+    { "days": "Tuesday–Thursday", "hours": "9:00 AM–5:30 PM" },
+    { "days": "Friday", "hours": "9:00 AM–6:30 PM" },
+    { "days": "Saturday", "hours": "9:00 AM–5:00 PM" },
+    { "days": "Sunday–Monday", "hours": "Closed" }
+  ],
+  "services": [
+    { "id": "car-wash", "name": "Car Wash", "description": "Exterior clean" },
+    { "id": "mini-valet", "name": "Mini Valet", "description": "Wash + interior refresh" },
+    { "id": "full-valet", "name": "Full Valet", "description": "Thorough inside & out clean" }
+  ],
+  "showPrices": false,
+  "booking": {
+    "defaultService": "mini-valet",
+    "defaultDate": null,
+    "defaultTime": null,
+    "timeStepMinutes": 30,
+    "minimumLeadMinutes": 60,
+    "maximumAdvanceDays": 90,
+    "lastRequestedStartMinutesBeforeClose": 30,
+    "closedDates": [],
+    "requiresOperatorConfirmation": true,
+    "automaticSend": false,
+    "automaticAvailabilityCheck": false
+  },
+  "deployment": {
+    "mode": "static",
+    "basePath": "/",
+    "publishInImplementationTask": false,
+    "canonicalDomain": null
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "1440": {
+    "viewportWidth": 1440,
+    "documentHeight": 1915,
+    "boxes": {
+      "heroImage": {
+        "x": 80.0,
+        "y": 510,
+        "width": 696,
+        "height": 391.5
+      },
+      "booking": {
+        "x": 840.0,
+        "y": 152,
+        "width": 520,
+        "height": 890
+      },
+      "howItWorks": {
+        "x": 80.0,
+        "y": 1106,
+        "width": 1280,
+        "height": 160
+      },
+      "findUs": {
+        "x": 0,
+        "y": 1267,
+        "width": 1440,
+        "height": 472
+      }
+    },
+    "state": "default; Mini Valet selected; date/time/name/phone/notes empty"
+  },
+  "834": {
+    "viewportWidth": 834,
+    "documentHeight": 3072,
+    "boxes": {
+      "heroImage": {
+        "x": 77.0,
+        "y": 364,
+        "width": 680,
+        "height": 382.5
+      },
+      "booking": {
+        "x": 157.0,
+        "y": 770.5,
+        "width": 520,
+        "height": 890.0
+      },
+      "howItWorks": {
+        "x": 32.0,
+        "y": 1708.5,
+        "width": 770,
+        "height": 276.0
+      },
+      "findUs": {
+        "x": 0,
+        "y": 1985.5,
+        "width": 834,
+        "height": 816.0
+      }
+    },
+    "state": "default; Mini Valet selected; date/time/name/phone/notes empty"
+  },
+  "390": {
+    "viewportWidth": 390,
+    "documentHeight": 3004,
+    "boxes": {
+      "heroImage": {
+        "x": 20.0,
+        "y": 336,
+        "width": 350,
+        "height": 196.875
+      },
+      "booking": {
+        "x": 20.0,
+        "y": 556.875,
+        "width": 350,
+        "height": 934.0
+      },
+      "howItWorks": {
+        "x": 20.0,
+        "y": 1538.875,
+        "width": 350,
+        "height": 354.0
+      },
+      "findUs": {
+        "x": 0,
+        "y": 1893.875,
+        "width": 390,
+        "height": 840.0
+      }
+    },
+    "state": "default; Mini Valet selected; date/time/name/phone/notes empty"
+  }
+}

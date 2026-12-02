@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "timeZone": "Europe/Dublin",
+  "fixturesAreNotProductionDefaults": true,
+  "now": "2026-12-08T09:00:00Z",
+  "validForm": {
+    "service": "mini-valet",
+    "preferredDate": "2026-12-10",
+    "preferredTime": "10:00",
+    "name": "Test Customer",
+    "phone": "+353 00 000 0000",
+    "notes": "Black hatchback"
+  },
+  "expectedMessage": "Hello Grove Car Wash & Valet,\n\nI’d like to request a visit.\n\nService: Mini Valet\nPreferred date: Thursday, 10 December 2026\nPreferred time: 10:00 (Ireland time)\nName: Test Customer\nPhone: +353 00 000 0000\nVehicle / notes: Black hatchback\n\nPlease confirm availability. Thank you!",
+  "emptyNotesValue": "Not provided",
+  "encodingFixture": {
+    "name": "Áine O’Neill",
+    "notes": "Black car & child seat + mats?\nPlease call first."
+  },
+  "todayFirstTimeAtExactMinute": "10:00",
+  "todayFirstTimeAtOneSecondPastMinute": "10:30",
+  "futureTuesdayLastTime": "17:00",
+  "futureFridayLastTime": "18:00",
+  "futureSaturdayLastTime": "16:30",
+  "testPolicy": "Intercept external navigation. Never send these example details to the real operator."
+}

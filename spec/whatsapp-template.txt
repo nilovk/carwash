@@ -1,0 +1,12 @@
+Hello Grove Car Wash & Valet,
+
+I’d like to request a visit.
+
+Service: {serviceName}
+Preferred date: {weekday}, {day} {month} {year}
+Preferred time: {HH:mm} (Ireland time)
+Name: {trimmedName}
+Phone: {trimmedPhone}
+Vehicle / notes: {trimmedNotesOrNotProvided}
+
+Please confirm availability. Thank you!
